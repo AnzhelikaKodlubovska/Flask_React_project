@@ -1,0 +1,50 @@
+/* Header.css */
+.header {
+  display: flex;
+  justify-content: space-between; /* простір між логотипом і навігацією */
+  align-items: center;
+  padding: 15px 30px; /* відступи зверху/знизу і з боків */
+  background-color: #005f73;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* відстань між лого і текстом */
+}
+
+.logo img {
+  width: 50px; /* ширина лого */
+  height: auto; /* пропорційна висота */
+}
+
+.logo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white; /* твій колір */
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 20px; /* відстань між пунктами меню */
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: var(--accent-color);
+}
+
+.lang-switcher {
+  margin-left: 20px; /* відстань від навігації */
+  font-weight: 500;
+  cursor: pointer;
+  color: white;
+}
